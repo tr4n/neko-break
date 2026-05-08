@@ -1,0 +1,16 @@
+{
+  "name": "nekobreak",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-icons.cjs && node scripts/build.cjs",
+    "dev": "node scripts/generate-icons.cjs && node scripts/watch.cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/chrome": "^0.0.268",
+    "esbuild": "^0.21.0",
+    "typescript": "^5.4.5"
+  }
+}
